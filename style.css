@@ -1,0 +1,101 @@
+/*
+h1=>selector
+color=>property
+red=>value
+*/
+h1{
+    color:yellowgreen;/*=>declaration*/
+    font-size: 60px;/*=>declaretion*/
+}
+p{
+    color:rebeccapurple;
+    font-size: 20px;
+}
+p{
+    color: rgb(0, 4, 255);
+}
+div{
+    width: 700px;
+    height:300px;
+    background: gold;
+    margin-bottom:20px ;
+}
+div p{
+    color: blue;
+}
+.text-bk{
+    color: blueviolet;
+}
+.first-div{
+    background: green;
+}
+.first-div p{
+    color: brown;
+}
+.first-div{
+    margin: 0;
+}   `                
+#big-div{
+    width: 800px; 
+}
+.a{
+    background-color: rgb(54, 42, 165);
+    width: 1500px;
+    height: 20px;
+}
+.b{
+    background-color:greenyellow ;
+    width: 1500px;
+    height: 20px;
+}
+.c{
+    background-color: rgb(255, 0, 179);
+width: 1500px;
+height: 20px;
+}
+.d{
+background-color: aquamarine;
+width: 1500px;
+height: 20px;
+}
+.e{
+background-color:yellow ;
+width: 1500px;
+height: 20px;
+}
+.f{
+background-color: palegreen;
+width: 1500px;
+height: 20px;
+}
+.g{
+    background-color:palevioletred ;
+    width: 1500px;
+height: 20px;}
+.i{
+    background-color: crimson;
+    width: 1500px;
+    height: 20px;
+}
+.j{
+    background-color: darkgreen;
+    width: 1500px;
+    height: 20px;
+}
+.k{
+background-color: deeppink;
+width: 1500px;
+height: 20px;
+
+}
+.l{
+    background-color: seagreen;
+    width: 1500px;
+    height: 20px;
+}
+
+
+div:hover{
+    background-color: blueviolet;
+    color: aqua;
+}
